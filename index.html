@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090711"><meta name="description" content="TIKTOK OSINT PRO: análise de dados públicos de perfis TikTok."><title>TIKTOK OSINT PRO — Intelligence Dashboard</title><link rel="stylesheet" href="./styles.css"></head>
+<body><div class="ambient"></div>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">T</span><span>TIKTOK <b>OSINT PRO</b><small>PUBLIC PROFILE INTELLIGENCE</small></span></a><div class="top-right"><span class="status"><i></i> SISTEMA ONLINE</span><a class="top-link" href="#tools">FERRAMENTAS</a></div></header>
+<main>
+<section class="hero"><div class="eyebrow">⛩ SOCIAL INTELLIGENCE / PUBLIC DATA</div><h1>Conheça os dados.<br><span>Entenda o perfil.</span></h1><p class="lead">Uma central de análise para informações publicamente disponíveis no TikTok. Consulte, calcule indicadores e gere relatórios.</p>
+<form id="lookup-form" class="search"><span class="at">@</span><input id="username" maxlength="180" placeholder="Digite @usuário ou cole o link do perfil" autocomplete="off" required><button id="search-btn">ANALISAR CONTA <span>↗</span></button></form><p class="hint">Sem senha · Sem login TikTok · Somente dados públicos</p><div id="message" class="message" role="status" aria-live="polite"></div>
+<div class="trust"><span>✓ Consulta pública</span><span>✓ Relatório exportável</span><span>✓ Sem acesso privado</span></div></section>
+<section id="result" class="result hidden">
+<div class="report-head"><div><div class="eyebrow">RELATÓRIO DE INTELIGÊNCIA</div><h2>Análise do perfil</h2><small id="checked-at"></small></div><div class="actions"><button id="share-btn" class="ghost">↗ COMPARTILHAR</button><button id="export-btn" class="ghost">↓ JSON</button></div></div>
+<article class="profile-card"><div class="profile-main"><img id="avatar" alt="Avatar público"><div class="identity"><div class="name-line"><h3 id="nickname">—</h3><span id="verified"></span></div><p id="handle">@—</p><p id="bio" class="bio"></p><a id="profile-link" target="_blank" rel="noopener noreferrer">Abrir perfil original ↗</a></div></div><div class="stats">
+<div><strong id="followers">—</strong><span>SEGUIDORES</span></div><div><strong id="following">—</strong><span>SEGUINDO</span></div><div><strong id="likes">—</strong><span>CURTIDAS</span></div><div><strong id="videos-count">—</strong><span>VÍDEOS</span></div></div><div class="report-grid">
+<div class="panel"><div class="panel-title">IDENTIFICAÇÃO</div><div id="identity-data" class="data-list"></div></div>
+<div class="panel"><div class="panel-title">CONTA E PRIVACIDADE</div><div id="privacy-data" class="data-list"></div></div>
+<div class="panel wide"><div class="panel-title">ANÁLISE DE ENGAJAMENTO <span class="subtle">calculada com vídeos públicos disponíveis</span></div><div class="metric-grid"><div><b id="engagement">—</b><small>ENGAJAMENTO</small></div><div><b id="avg-views">—</b><small>MÉDIA DE VIEWS</small></div><div><b id="avg-likes">—</b><small>MÉDIA DE CURTIDAS</small></div><div><b id="analyzed">—</b><small>VÍDEOS ANALISADOS</small></div></div><p id="analytics-note" class="fine"></p></div>
+<div class="panel wide"><div class="panel-title">VÍDEOS PÚBLICOS RECENTES</div><div id="videos" class="videos"><p class="empty">A página não forneceu vídeos para esta consulta.</p></div></div></div>
+<div class="report-foot"><span id="source"></span><span id="completeness"></span></div></article>
+</section>
+<section id="tools" class="tools"><div class="section-intro"><div class="eyebrow">SUÍTE DE FERRAMENTAS</div><h2>Mais que um visualizador.</h2><p>Indicadores calculados somente quando os dados de origem estão disponíveis.</p></div><div class="tool-grid">
+<div class="tool"><span>01 / PERFIL</span><h3>Visualizador público</h3><p>Nome, bio, avatar, métricas e link original.</p></div>
+<div class="tool"><span>02 / PAÍS</span><h3>Região da conta</h3><p>Exibe a região informada pela fonte quando disponível; não deduz localização pessoal.</p></div>
+<div class="tool"><span>03 / IDADE</span><h3>Data de criação</h3><p>Calcula idade da conta apenas se a data de criação vier nos dados públicos.</p></div>
+<div class="tool"><span>04 / ENGAGEMENT</span><h3>Calculadora de engajamento</h3><p>Médias e taxa calculadas a partir dos vídeos obtidos na consulta.</p></div>
+<div class="tool"><span>05 / IDENTIFIERS</span><h3>IDs públicos</h3><p>User ID, short ID e secUid quando expostos pela página.</p></div>
+<div class="tool"><span>06 / RELATÓRIO</span><h3>Exportar e compartilhar</h3><p>Baixe JSON ou compartilhe o link do relatório local.</p></div>
+</div></section>
+<aside class="notice"><b>TRANSPARÊNCIA E LIMITES</b><p>O TikTok pode omitir campos, mudar a estrutura da página, limitar requisições ou exigir verificação. Esta ferramenta não acessa mensagens, senhas, e-mails ocultos, listas privadas ou conteúdo de contas privadas. Não contorna CAPTCHA, login ou controles de privacidade. País, idade, identificadores e vídeos só aparecem quando a fonte realmente os fornece.</p></aside>
+</main><footer class="page-footer">TIKTOK OSINT PRO · INDEPENDENT OPEN-SOURCE PROJECT · NÃO AFILIADO AO TIKTOK</footer>
+<script src="./config.js"></script><script src="./app.js"></script></body></html>
